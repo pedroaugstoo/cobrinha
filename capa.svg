@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Uma partida de Cobrinha">
+  <defs>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff1f8"/><stop offset="1" stop-color="#dde2ed"/></linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#cdd4e2"/><stop offset="1" stop-color="#e6eaf2"/></linearGradient>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a3aec6"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <radialGradient id="o" cx=".32" cy=".28" r=".8"><stop stop-color="#ffab80"/><stop offset=".45" stop-color="#f97e48"/><stop offset="1" stop-color="#df571f"/></radialGradient>
+    <radialGradient id="g" cx=".32" cy=".28" r=".8"><stop stop-color="#fff6c9"/><stop offset=".45" stop-color="#f9cc3e"/><stop offset="1" stop-color="#c98a0a"/></radialGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="7" dy="10" stdDeviation="9" flood-color="#5c6a90" flood-opacity=".5"/></filter>
+    <filter id="big" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="22" dy="26" stdDeviation="28" flood-color="#8f9bba" flood-opacity=".6"/></filter>
+    <circle id="d" r="6.500" fill="url(#h)"/>
+  </defs>
+  <rect width="1280" height="720" fill="#e4e8f1"/>
+  <rect x="68" y="24" width="1144" height="672" rx="60" fill="url(#c)" filter="url(#big)"/>
+  <rect x="108" y="64" width="720" height="592" rx="50" fill="url(#p)" stroke="#bcc5d8" stroke-width="2"/>
+  <g>
+    <use href="#d" x="152" y="108"/><use href="#d" x="215" y="108"/><use href="#d" x="278" y="108"/><use href="#d" x="341" y="108"/><use href="#d" x="404" y="108"/><use href="#d" x="467" y="108"/><use href="#d" x="530" y="108"/><use href="#d" x="593" y="108"/><use href="#d" x="656" y="108"/><use href="#d" x="719" y="108"/><use href="#d" x="782" y="108"/>
+    <use href="#d" x="152" y="171"/><use href="#d" x="215" y="171"/><use href="#d" x="278" y="171"/><use href="#d" x="341" y="171"/><use href="#d" x="404" y="171"/><use href="#d" x="467" y="171"/><use href="#d" x="530" y="171"/><use href="#d" x="593" y="171"/><use href="#d" x="656" y="171"/><use href="#d" x="719" y="171"/><use href="#d" x="782" y="171"/>
+    <use href="#d" x="152" y="234"/><use href="#d" x="215" y="234"/><use href="#d" x="278" y="234"/><use href="#d" x="341" y="234"/><use href="#d" x="404" y="234"/><use href="#d" x="467" y="234"/><use href="#d" x="530" y="234"/><use href="#d" x="593" y="234"/><use href="#d" x="656" y="234"/><use href="#d" x="719" y="234"/><use href="#d" x="782" y="234"/>
+    <use href="#d" x="152" y="297"/><use href="#d" x="215" y="297"/><use href="#d" x="278" y="297"/><use href="#d" x="341" y="297"/><use href="#d" x="404" y="297"/><use href="#d" x="467" y="297"/><use href="#d" x="530" y="297"/><use href="#d" x="593" y="297"/><use href="#d" x="656" y="297"/><use href="#d" x="719" y="297"/><use href="#d" x="782" y="297"/>
+    <use href="#d" x="152" y="360"/><use href="#d" x="215" y="360"/><use href="#d" x="278" y="360"/><use href="#d" x="341" y="360"/><use href="#d" x="404" y="360"/><use href="#d" x="467" y="360"/><use href="#d" x="530" y="360"/><use href="#d" x="593" y="360"/><use href="#d" x="656" y="360"/><use href="#d" x="719" y="360"/><use href="#d" x="782" y="360"/>
+    <use href="#d" x="152" y="423"/><use href="#d" x="215" y="423"/><use href="#d" x="278" y="423"/><use href="#d" x="341" y="423"/><use href="#d" x="404" y="423"/><use href="#d" x="467" y="423"/><use href="#d" x="530" y="423"/><use href="#d" x="593" y="423"/><use href="#d" x="656" y="423"/><use href="#d" x="719" y="423"/><use href="#d" x="782" y="423"/>
+    <use href="#d" x="152" y="486"/><use href="#d" x="215" y="486"/><use href="#d" x="278" y="486"/><use href="#d" x="341" y="486"/><use href="#d" x="404" y="486"/><use href="#d" x="467" y="486"/><use href="#d" x="530" y="486"/><use href="#d" x="593" y="486"/><use href="#d" x="656" y="486"/><use href="#d" x="719" y="486"/><use href="#d" x="782" y="486"/>
+    <use href="#d" x="152" y="549"/><use href="#d" x="215" y="549"/><use href="#d" x="278" y="549"/><use href="#d" x="341" y="549"/><use href="#d" x="404" y="549"/><use href="#d" x="467" y="549"/><use href="#d" x="530" y="549"/><use href="#d" x="593" y="549"/><use href="#d" x="656" y="549"/><use href="#d" x="719" y="549"/><use href="#d" x="782" y="549"/>
+    <use href="#d" x="152" y="612"/><use href="#d" x="215" y="612"/><use href="#d" x="278" y="612"/><use href="#d" x="341" y="612"/><use href="#d" x="404" y="612"/><use href="#d" x="467" y="612"/><use href="#d" x="530" y="612"/><use href="#d" x="593" y="612"/><use href="#d" x="656" y="612"/><use href="#d" x="719" y="612"/><use href="#d" x="782" y="612"/>
+  </g>
+  <g filter="url(#s)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M530 297H372Q341 297 341 328V391Q341 422 372 422H520" stroke="#c3ccde" stroke-width="44"/>
+    <path d="M529 295H371Q339 295 339 327V390Q339 420 371 420H519" stroke="#fdfdff" stroke-width="37"/>
+    <circle cx="530" cy="297" r="27" fill="#fbfcff"/>
+  </g>
+  <circle cx="341" cy="320" r="19" fill="#f8bd35"/>
+  <circle cx="537" cy="285" r="6" fill="#20242e"/><circle cx="537" cy="309" r="6" fill="#20242e"/>
+  <circle cx="656" cy="486" r="22" fill="url(#o)" filter="url(#s)"/>
+  <circle cx="782" cy="108" r="22" fill="url(#g)" filter="url(#s)"/>
+  <path d="M782 94l3 11 11 3-11 3-3 11-3-11-11-3 11-3z" fill="#fff"/>
+  <path d="M782 78a30 30 0 1 1-29 38" fill="none" stroke="#c48a0c" stroke-width="4" stroke-linecap="round"/>
+  <text x="876" y="110" font-size="38" font-weight="600" fill="#b3bdd2">cobrinha</text>
+  <g filter="url(#s)"><circle cx="1067" cy="95" r="31" fill="#f3f5fa"/><circle cx="1141" cy="95" r="31" fill="#f3f5fa"/></g>
+  <circle cx="1067" cy="95" r="9" fill="none" stroke="#5b6377" stroke-width="7"/><circle cx="1067" cy="95" r="14" fill="none" stroke="#5b6377" stroke-width="5" stroke-dasharray="6 5"/>
+  <path d="M1132 84h6v22h-6zM1144 84h6v22h-6z" fill="#f4703a"/>
+  <text x="872" y="266" font-size="124" font-weight="300" letter-spacing="-6" fill="#262a35">240</text>
+  <text x="876" y="307" font-size="22" fill="#5b6377">Pontos</text>
+  <text x="876" y="343" font-size="22" fill="#5b6377">Recorde no médio <tspan font-weight="600" fill="#262a35">960</tspan></text>
+  <circle cx="1019" cy="524" r="126" fill="url(#p)" stroke="#bcc5d8" stroke-width="2"/>
+  <path d="M1019 408l10 16h-20zM1019 640l10-16h-20zM903 524l16-10v20z" fill="#a7b1c7"/><path d="M1135 524l-16-10v20z" fill="#f4703a"/>
+  <circle cx="1045" cy="524" r="66" fill="#eef1f7" filter="url(#s)"/><circle cx="1045" cy="524" r="43" fill="url(#p)"/>
+</svg>
