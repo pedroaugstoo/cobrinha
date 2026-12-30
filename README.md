@@ -34,4 +34,4 @@ Coma as bolinhas para crescer e somar pontos. A partida acaba quando a cobrinha 
 
 ## Sobre o projeto
 
-O jogo inteiro está em um único arquivo, `index.html`, feito com HTML, CSS e JavaScript, sem bibliotecas. Para jogar sem internet, baixe esse arquivo e abra no navegador. Os recordes ficam guardados somente no seu aparelho.
+Feito com HTML, CSS e JavaScript, sem bibliotecas: `index.html` monta a página, `estilo.css` cuida do visual, `jogo.js` das regras e `desenho.js` do desenho e dos controles. Para jogar sem internet, baixe o projeto em **Code > Download ZIP** e abra `index.html` no navegador. Os recordes ficam guardados somente no seu aparelho.
