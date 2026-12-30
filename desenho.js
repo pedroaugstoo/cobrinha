@@ -222,7 +222,10 @@ const drop=e=>{if(!dragging||e.pointerId!==dialId)return;dragging=false;knob.cla
 dial.addEventListener("pointerup",drop);dial.addEventListener("pointercancel",drop);dial.addEventListener("lostpointercapture",drop);
 
 let sw=null;
-board.addEventListener("pointerdown",e=>{if(!sw&&!setOpen&&e.target.id!=="go")sw={id:e.pointerId,x:e.clientX,y:e.clientY}});
+addEventListener("pointerdown",e=>{
+  if(sw||setOpen||e.target.closest&&e.target.closest("#dial,button"))return;
+  sw={id:e.pointerId,x:e.clientX,y:e.clientY};
+});
 addEventListener("pointermove",e=>{
   if(!sw||e.pointerId!==sw.id)return;const x=e.clientX-sw.x,y=e.clientY-sw.y;
   if(Math.max(Math.abs(x),Math.abs(y))<18)return;
