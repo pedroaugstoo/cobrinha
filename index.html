@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Cobrinha</title>
+<meta name="description" content="Jogo da cobrinha com visual macio, bolinha dourada, modo noturno e três níveis de dificuldade.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cobrinha">
+<meta property="og:description" content="Coma as bolinhas, pegue a dourada e bata seu recorde. Jogue direto no navegador.">
+<meta property="og:url" content="https://pedroaugstoo.github.io/cobrinha/">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/pedroaugstoo/cobrinha">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="icone.svg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="card" class="tall">
+  <header>
+    <h1>cobrinha</h1>
+    <div class="tools">
+      <button class="round" id="gear" aria-label="Configurações"></button>
+      <button class="round" id="pause" aria-label="Pausar"></button>
+    </div>
+  </header>
+  <section id="board">
+    <canvas id="cv" role="img" aria-label=""></canvas>
+    <div id="rim"></div>
+    <div id="over" class="panel"><h2 id="ot"></h2><p id="op"></p><button id="go" class="main"></button></div>
+    <div id="set" class="panel" role="dialog" aria-label="Configurações">
+      <h2>Dificuldade</h2>
+      <div id="levels" role="radiogroup" aria-label="Dificuldade"><button role="radio" data-l="facil">Fácil</button><button role="radio" data-l="medio">Médio</button><button role="radio" data-l="dificil">Difícil</button></div>
+      <p id="ld"></p>
+      <div id="opts"><button id="snd" class="sw" role="switch"><span>Som</span><i></i></button><button id="ngt" class="sw" role="switch"><span>Modo noturno</span><i></i></button></div>
+      <button id="ok" class="main">Pronto</button>
+    </div>
+    <canvas id="fx" aria-hidden="true"></canvas>
+  </section>
+  <section id="ctrl">
+    <div class="score"><span id="num">0</span><div class="lab">Pontos</div><div class="lab"><span id="bl">Recorde</span> <b id="best">0</b></div></div>
+    <div id="dial" aria-label="Direcional">
+      <i class="ar" data-d="up"></i><i class="ar" data-d="down"></i><i class="ar" data-d="left"></i><i class="ar" data-d="right"></i>
+      <div id="knob"></div>
+    </div>
+  </section>
+</main>
+<script src="jogo.js"></script>
+<script src="desenho.js"></script>
+</body>
+</html>
